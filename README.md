@@ -2,6 +2,8 @@
 
 Computer Science student at **UC Davis** (B.S. expected **June 2027**) building AI-assisted tools, backend workflows, and interactive games in **C++, Python, C#, and GDScript**. Previously a **Data Science & Development Intern** at **Asistee K.K.** in Tokyo, Japan.
 
+**[Try my interactive portfolio](https://chiamin-yeh.pages.dev/)** — Solve a BabaGames puzzle, replay a BabaBot transaction test, and see how a Leaf Node experiment becomes an animated film.
+
 ---
 
 #### Featured Projects
